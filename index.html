@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Fundamentals Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Coding Fundamentals Quiz</h1>
+            <div id="timer">Time: <span id="time">05:00</span></div>   <!-- change the number here if you have changed the timer in JS code -->
+        </header>
+        
+        <main>
+            <!-- Welcome Screen -->
+            <div id="welcome-screen" class="screen active">
+                <h2>Welcome to the Coding Quiz!</h2>
+                <p>Test your knowledge of coding fundamentals. You'll have 5 minutes to answer 5 questions.</p>
+                <button id="start-btn" class="btn">Start Quiz</button>
+            </div>
+            
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="screen">
+                <div class="progress">Question <span id="current-question">1</span> of 5</div>
+                <h2 id="question-text">Question text goes here</h2>
+                <div id="options-container">
+                    <!-- Options will be dynamically generated -->
+                </div>
+                <button id="next-btn" class="btn">Next Question</button>
+            </div>
+            
+            <!-- Results Screen -->
+            <div id="results-screen" class="screen">
+                <h2>Quiz Completed!</h2>
+                <div class="results-container">
+                    <p>Your Score: <span id="score">0</span>/5</p>
+                    <p>Time Taken: <span id="time-taken">00:00</span></p>
+                </div>
+                <button id="restart-btn" class="btn">Restart Quiz</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
